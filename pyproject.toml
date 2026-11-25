@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dogru-mu-samet"
+version = "0.1.0"
+description = "Dependency-free detector for degenerate LLM output: header and paragraph repetition, low entropy, runaway streams."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Sakir Cimen" }]
+keywords = ["llm", "output-validation", "guardrails", "text-quality", "streaming", "kutai"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/msakirc/dogru-mu-samet"
+Repository = "https://github.com/msakirc/dogru-mu-samet"
+Monorepo = "https://github.com/msakirc/kutai/tree/main/packages/dogru_mu_samet"
+
+[tool.setuptools.packages.find]
+where = ["src"]
