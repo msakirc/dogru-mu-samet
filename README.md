@@ -137,7 +137,7 @@ free of the rest of the system.
 
 ## License
 
-MIT. See [LICENSE](https://github.com/msakirc/kutai/blob/main/LICENSE).
+[PolyForm Strict License 1.0.0](https://github.com/msakirc/kutai/blob/main/LICENSE). Individuals may use it for personal, noncommercial purposes, and so may charities, schools, public research bodies and government institutions. **Companies need written permission**, and nobody may change or redistribute it. For a license, [contact me on GitHub](https://github.com/msakirc).
 
 ---
 <a id="türkçe"></a>
@@ -280,4 +280,4 @@ kalanından bağımsız kalmalıdır.
 
 ### Lisans
 
-MIT. [LICENSE](https://github.com/msakirc/kutai/blob/main/LICENSE) dosyasına bakın.
+[PolyForm Strict License 1.0.0](https://github.com/msakirc/kutai/blob/main/LICENSE). Kişiler bu paketi kişisel ve ticari olmayan amaçlarla kullanabilir. Hayır kurumları, okullar, kamu araştırma kurumları ve devlet kurumları da kullanabilir. **Şirketlerin yazılı izin alması gerekir.** Kimse kodu değiştiremez ya da başkasına dağıtamaz. İzin için [GitHub üzerinden bana ulaşın](https://github.com/msakirc).

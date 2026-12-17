@@ -7,7 +7,7 @@ name = "dogru-mu-samet"
 version = "0.1.0"
 description = "Dependency-free detector for degenerate LLM output: header and paragraph repetition, low entropy, runaway streams."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 authors = [{ name = "Sakir Cimen" }]
 keywords = ["llm", "output-validation", "guardrails", "text-quality", "streaming", "kutai"]
 classifiers = [
